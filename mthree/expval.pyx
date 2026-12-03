@@ -68,6 +68,8 @@ def exp_val(object dist, str exp_ops='', dict dict_ops={}):
         else:
             oper_prod = 1
             for kk in range(bits_len):
+                if key[kk] != 48 and key[kk] != 49:
+                    raise M3Error('Distribution keys must be bitstrings.')
                 oper_prod *= OPER_MAP[2*ops[kk] + <int>(key[kk])-48]
 
         exp_val += val * oper_prod
