@@ -445,7 +445,8 @@ class M3Mitigation:
         Parameters:
             counts (dict, list): Input counts dict or list of dicts.
             qubits (dict, array_like): Qubits on which measurements applied.
-            distance (int): Distance to correct for. Default=num_bits
+            distance (int): Distance to correct for. Default=min(num_bits, 3);
+                            pass -1 for the full distance (num_bits).
             method (str): Solution method: 'auto', 'direct' or 'iterative'.
             max_iter (int): Max. number of iterations, Default=25.
             tol (float): Convergence tolerance of iterative method, Default=1e-4.
@@ -550,7 +551,8 @@ class M3Mitigation:
         Parameters:
             counts (dict): Input counts dict.
             qubits (array_like): Qubits on which measurements applied.
-            distance (int): Distance to correct for. Default=num_bits
+            distance (int): Distance to correct for. Default=min(num_bits, 3);
+                            pass -1 for the full distance (num_bits).
             method (str): Solution method: 'auto', 'direct' or 'iterative'.
             max_iter (int): Max. number of iterations, Default=25.
             tol (float): Convergence tolerance of iterative method, Default=1e-3.
