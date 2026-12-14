@@ -3,10 +3,10 @@
   <head><meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width,initial-scale=1"/>
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="genindex.html" /><link rel="search" title="Search" href="search.html" /><link rel="next" title="Using distribution collections" href="collections.html" /><link rel="prev" title="Obtaining expectation values" href="expvals.html" />
+<link rel="index" title="Index" href="genindex.html" /><link rel="search" title="Search" href="search.html" />
 
     <!-- Generated with Sphinx 7.3.7 and Furo 2024.01.29 -->
-        <title>Mitigating sampling problems - Mthree 3.0.0</title>
+        <title>Mitigate sampling problems - Mthree 3.0.1</title>
       <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=135e06be" />
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="_static/styles/qiskit-sphinx-theme.css?v=fe84956c" />
@@ -144,7 +144,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="index.html"><div class="brand">Mthree 3.0.0</div></a>
+      <a href="index.html"><div class="brand">Mthree 3.0.1</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -171,70 +171,14 @@
     </div>
   </a>
   
-  <span class="sidebar-brand-text">Mthree 3.0.0</span>
+  <span class="sidebar-brand-text">Mthree 3.0.1</span>
 </div><form class="sidebar-search-container" method="get" action="search.html" role="search">
   <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
   <input type="hidden" name="check_keywords" value="yes">
   <input type="hidden" name="area" value="default">
 </form>
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
-  <ul>
-<li class="toctree-l1"><a class="reference internal" href="index.html">mthree (3.0.0)</a></li>
-<li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a></li>
-<li class="toctree-l1"><a class="reference internal" href="citing.html">Citing</a></li>
-<li class="toctree-l1"><a class="reference internal" href="papers.html">Papers using M3</a></li>
-</ul>
-<p class="caption" role="heading"><span class="caption-text">User guide</span></p>
-<ul class="current">
-<li class="toctree-l1"><a class="reference internal" href="basic.html">Basic usage</a></li>
-<li class="toctree-l1"><a class="reference internal" href="runtime.html">Using Runtime modes</a></li>
-<li class="toctree-l1"><a class="reference internal" href="transpiled.html">Transpiled circuits</a></li>
-<li class="toctree-l1"><a class="reference internal" href="expvals.html">Expectation values</a></li>
-<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Sampling problems</a></li>
-<li class="toctree-l1"><a class="reference internal" href="collections.html">Using collections</a></li>
-<li class="toctree-l1"><a class="reference internal" href="grouped.html">Grouped operators</a></li>
-<li class="toctree-l1"><a class="reference internal" href="error.html">Error analysis</a></li>
-<li class="toctree-l1"><a class="reference internal" href="marginals.html">Low-weight operators</a></li>
-<li class="toctree-l1"><a class="reference internal" href="probs.html">Obtaining probabilities</a></li>
-<li class="toctree-l1"><a class="reference internal" href="cal_io.html">Saving and loading calibrations</a></li>
-<li class="toctree-l1"><a class="reference internal" href="utils.html">Utility functions</a></li>
-<li class="toctree-l1"><a class="reference internal" href="balanced.html">Balanced calibration</a></li>
-<li class="toctree-l1"><a class="reference internal" href="advanced.html">Advanced usage</a></li>
-</ul>
-<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="tutorials/01_M3_ex1.html">M3 paper example</a></li>
-<li class="toctree-l1"><a class="reference internal" href="tutorials/02_correcting_probs.html">Correcting probabilities</a></li>
-<li class="toctree-l1"><a class="reference internal" href="tutorials/03_qv_example.html">Quantum Volume</a></li>
-<li class="toctree-l1"><a class="reference internal" href="tutorials/04_dynamic_bv.html">Dynamic Bernstein–Vazirani</a></li>
-<li class="toctree-l1"><a class="reference internal" href="tutorials/10_basic_vqe.html">Basic mitigated VQE</a></li>
-</ul>
-<p class="caption" role="heading"><span class="caption-text">API Documentation</span></p>
-<ul>
-<li class="toctree-l1 has-children"><a class="reference internal" href="apidocs/main.html">Mitigation class</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Mitigation class</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
-<li class="toctree-l2"><a class="reference internal" href="stubs/mthree.M3Mitigation.html">mthree.M3Mitigation</a></li>
-</ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="apidocs/classes.html">Distributions</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Distributions</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
-<li class="toctree-l2"><a class="reference internal" href="stubs/mthree.classes.QuasiDistribution.html">mthree.classes.QuasiDistribution</a></li>
-<li class="toctree-l2"><a class="reference internal" href="stubs/mthree.classes.ProbDistribution.html">mthree.classes.ProbDistribution</a></li>
-</ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="apidocs/classes.html#distribution-collections">Distribution collections</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of Distribution collections</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
-<li class="toctree-l2"><a class="reference internal" href="stubs/mthree.classes.QuasiCollection.html">mthree.classes.QuasiCollection</a></li>
-<li class="toctree-l2"><a class="reference internal" href="stubs/mthree.classes.ProbCollection.html">mthree.classes.ProbCollection</a></li>
-</ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="apidocs/utils.html">Utility functions</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of Utility functions</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
-<li class="toctree-l2"><a class="reference internal" href="stubs/mthree.utils.final_measurement_mapping.html">mthree.utils.final_measurement_mapping</a></li>
-<li class="toctree-l2"><a class="reference internal" href="stubs/mthree.utils.expval.html">mthree.utils.expval</a></li>
-<li class="toctree-l2"><a class="reference internal" href="stubs/mthree.utils.stddev.html">mthree.utils.stddev</a></li>
-<li class="toctree-l2"><a class="reference internal" href="stubs/mthree.utils.expval_and_stddev.html">mthree.utils.expval_and_stddev</a></li>
-<li class="toctree-l2"><a class="reference internal" href="stubs/mthree.utils.marginal_distribution.html">mthree.utils.marginal_distribution</a></li>
-</ul>
-</li>
-</ul>
-
+  
 </div></div>
       </div>
       
@@ -265,9 +209,9 @@
           </label>
         </div>
         <article role="main">
-          <section id="Mitigating-sampling-problems">
-<h1>Mitigating sampling problems<a class="headerlink" href="#Mitigating-sampling-problems" title="Link to this heading">¶</a></h1>
-<p>There are many cases where one is interested in computing the most probable bitstring in the output distribution from a circuit. Although, M3 returns quasi-probabilities, the most likely bit-string is something that is always positive, and we can mitigate sampling problems of this form. Below is a simple example for Bernstein–Vazirani (BV) circuits.</p>
+          <section id="Mitigate-sampling-problems">
+<h1>Mitigate sampling problems<a class="headerlink" href="#Mitigate-sampling-problems" title="Link to this heading">¶</a></h1>
+<p>There are many cases in which we might want the most probable bitstring in the output distribution from a circuit. Although M3 returns quasi-probabilities, the most likely bitstring is something that is always positive, and we can mitigate sampling problems of this form. Below is a simple example for Bernstein–Vazirani (BV) circuits.</p>
 <section id="Frontmatter">
 <h2>Frontmatter<a class="headerlink" href="#Frontmatter" title="Link to this heading">¶</a></h2>
 <div class="nbinput nblast docutils container">
@@ -280,7 +224,7 @@
 <span class="kn">import</span><span class="w"> </span><span class="nn">mthree</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">use</span><span class="p">(</span><span class="s1">&#39;quantum-light&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">use</span><span class="p">(</span><span class="s1">'quantum-light'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -293,15 +237,15 @@
 </div>
 </div>
 </section>
-<section id="Setup-experiment">
-<h2>Setup experiment<a class="headerlink" href="#Setup-experiment" title="Link to this heading">¶</a></h2>
-<p>Here we generate BV circuits for all-ones bit-strings of various lengths, and transpile them against our target backend. We also create a (not-rigourous) function that finds the most likely bit-string from a distribution.</p>
+<section id="Set-up-the-experiment">
+<h2>Set up the experiment<a class="headerlink" href="#Set-up-the-experiment" title="Link to this heading">¶</a></h2>
+<p>Here we generate BV circuits for all-ones bitstrings of various lengths, and transpile them against our target backend. We also create a (not-rigourous) function that finds the most likely bitstring from a distribution.</p>
 <div class="nbinput nblast docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[3]:
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">bv_ones_circs</span><span class="p">(</span><span class="n">N</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Create a Bernstein–Vazirani (BV) circuit of width N</span>
+<span class="w">    </span><span class="sd">"""Create a Bernstein–Vazirani (BV) circuit of width N</span>
 
 <span class="sd">    Here the bit-string length is N-1</span>
 
@@ -310,7 +254,7 @@
 
 <span class="sd">    Returns:</span>
 <span class="sd">        QuantumCircuit: BV circuit</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">qc</span> <span class="o">=</span> <span class="n">QuantumCircuit</span><span class="p">(</span><span class="n">N</span><span class="p">,</span> <span class="n">N</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
     <span class="n">qc</span><span class="o">.</span><span class="n">x</span><span class="p">(</span><span class="n">N</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
     <span class="n">qc</span><span class="o">.</span><span class="n">h</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="n">N</span><span class="p">))</span>
@@ -322,7 +266,7 @@
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">most_likely_bitstring</span><span class="p">(</span><span class="n">dist</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Computes the most likely bit-string from a given distribution</span>
+<span class="w">    </span><span class="sd">"""Computes the most likely bit-string from a given distribution</span>
 
 <span class="sd">    Parameters:</span>
 <span class="sd">        dist (dict): Input distribution</span>
@@ -330,7 +274,7 @@
 <span class="sd">    Returns:</span>
 <span class="sd">        str: Most likely bit-string</span>
 <span class="sd">        int, float: Most likely value</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">sorted_dist</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">dist</span><span class="o">.</span><span class="n">items</span><span class="p">(),</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">item</span><span class="p">:</span> <span class="n">item</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">reverse</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span>
     <span class="n">key</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="nb">iter</span><span class="p">(</span><span class="n">sorted_dist</span><span class="o">.</span><span class="n">keys</span><span class="p">()))</span>
     <span class="n">val</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="nb">iter</span><span class="p">(</span><span class="n">sorted_dist</span><span class="o">.</span><span class="n">values</span><span class="p">()))</span>
@@ -357,8 +301,8 @@
 </div>
 </div>
 </section>
-<section id="Perform-experiment">
-<h2>Perform experiment<a class="headerlink" href="#Perform-experiment" title="Link to this heading">¶</a></h2>
+<section id="Perform-the-experiment">
+<h2>Perform the experiment<a class="headerlink" href="#Perform-the-experiment" title="Link to this heading">¶</a></h2>
 <p>We generate the raw data for the circuits, and then perform our mitigation in the usual way.</p>
 <div class="nbinput nblast docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[6]:
@@ -369,7 +313,7 @@
 </pre></div>
 </div>
 </div>
-<p>Get the success probability, validating that our returned bit-string is what we expect.</p>
+<p>Get the success probability, validating that our returned bitstring is what we expect.</p>
 <div class="nbinput nblast docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[7]:
 </pre></div>
@@ -378,8 +322,8 @@
 
 <span class="k">for</span> <span class="n">idx</span><span class="p">,</span> <span class="n">num_bits</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">bit_range</span><span class="p">):</span>
     <span class="n">max_bitstring</span><span class="p">,</span> <span class="n">max_value</span> <span class="o">=</span> <span class="n">most_likely_bitstring</span><span class="p">(</span><span class="n">counts</span><span class="p">[</span><span class="n">idx</span><span class="p">])</span>
-    <span class="k">if</span> <span class="n">max_bitstring</span> <span class="o">!=</span> <span class="s1">&#39;1&#39;</span><span class="o">*</span><span class="n">num_bits</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s1">&#39;Returned wrong bit-string&#39;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">max_bitstring</span> <span class="o">!=</span> <span class="s1">'1'</span><span class="o">*</span><span class="n">num_bits</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s1">'Returned wrong bit-string'</span><span class="p">)</span>
     <span class="n">raw_success_probs</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">max_value</span><span class="o">/</span><span class="n">shots</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -414,7 +358,7 @@
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-[&lt;qiskit_aer.jobs.aerjob.AerJob at 0x7f1c019686b0&gt;]
+[&lt;qiskit_aer.jobs.aerjob.AerJob at 0x7164bd5e8b90&gt;]
 </pre></div></div>
 </div>
 <div class="nbinput nblast docutils container">
@@ -425,7 +369,7 @@
 </pre></div>
 </div>
 </div>
-<p>Get the mitigated success probability, validating that our returned bit-string is what we expect.</p>
+<p>Get the mitigated success probability, validating that our returned bitstring is what we expect.</p>
 <div class="nbinput nblast docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[12]:
 </pre></div>
@@ -434,8 +378,8 @@
 
 <span class="k">for</span> <span class="n">idx</span><span class="p">,</span> <span class="n">num_bits</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">bit_range</span><span class="p">):</span>
     <span class="n">max_bitstring</span><span class="p">,</span> <span class="n">max_value</span> <span class="o">=</span> <span class="n">most_likely_bitstring</span><span class="p">(</span><span class="n">quasis</span><span class="p">[</span><span class="n">idx</span><span class="p">])</span>
-    <span class="k">if</span> <span class="n">max_bitstring</span> <span class="o">!=</span> <span class="s1">&#39;1&#39;</span><span class="o">*</span><span class="n">num_bits</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s1">&#39;Returned wrong bit-string&#39;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">max_bitstring</span> <span class="o">!=</span> <span class="s1">'1'</span><span class="o">*</span><span class="n">num_bits</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s1">'Returned wrong bit-string'</span><span class="p">)</span>
     <span class="n">mit_success_probs</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">max_value</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -443,16 +387,16 @@
 </section>
 <section id="Plot-results">
 <h2>Plot results<a class="headerlink" href="#Plot-results" title="Link to this heading">¶</a></h2>
-<p>Here we plot the results</p>
+<p>Here we plot the results:</p>
 <div class="nbinput docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[13]:
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">()</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">bit_range</span><span class="p">,</span> <span class="n">raw_success_probs</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Raw&#39;</span><span class="p">)</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">bit_range</span><span class="p">,</span> <span class="n">mit_success_probs</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Mitigated&#39;</span><span class="p">)</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s1">&#39;Success probability&#39;</span><span class="p">)</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s1">&#39;Bit-string length&#39;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">bit_range</span><span class="p">,</span> <span class="n">raw_success_probs</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">'Raw'</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">bit_range</span><span class="p">,</span> <span class="n">mit_success_probs</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">'Mitigated'</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s1">'Success probability'</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s1">'Bit-string length'</span><span class="p">)</span>
 <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">();</span>
 </pre></div>
 </div>
@@ -464,14 +408,6 @@
 <img alt="_images/sampling_19_0.png" src="_images/sampling_19_0.png" />
 </div>
 </div>
-<div class="nbinput nblast docutils container">
-<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[ ]:
-</pre></div>
-</div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span>
-</pre></div>
-</div>
-</div>
 </section>
 </section>
 
@@ -479,26 +415,8 @@
       </div>
       <footer>
         <div class="related-pages">
-          <a class="next-page" href="collections.html">
-              <div class="page-info">
-                <div class="context">
-                  <span>Next</span>
-                </div>
-                <div class="title">Using distribution collections</div>
-              </div>
-              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
-            </a>
-          <a class="prev-page" href="expvals.html">
-              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
-              <div class="page-info">
-                <div class="context">
-                  <span>Previous</span>
-                </div>
-                
-                <div class="title">Obtaining expectation values</div>
-                
-              </div>
-            </a>
+          
+          
         </div>
         <div class="bottom-of-page">
           <div class="left-details">
@@ -509,7 +427,7 @@
             
             <a href="https://github.com/pradyunsg/furo">Furo</a>
             <div class="last-updated">
-              Last updated on 2025/03/27</div>
+              Last updated on 2026/12/14</div>
           </div>
           <div class="right-details">
             
@@ -530,10 +448,10 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">Mitigating sampling problems</a><ul>
+<li><a class="reference internal" href="#">Mitigate sampling problems</a><ul>
 <li><a class="reference internal" href="#Frontmatter">Frontmatter</a></li>
-<li><a class="reference internal" href="#Setup-experiment">Setup experiment</a></li>
-<li><a class="reference internal" href="#Perform-experiment">Perform experiment</a></li>
+<li><a class="reference internal" href="#Set-up-the-experiment">Set up the experiment</a></li>
+<li><a class="reference internal" href="#Perform-the-experiment">Perform the experiment</a></li>
 <li><a class="reference internal" href="#Plot-results">Plot results</a></li>
 </ul>
 </li>
@@ -548,7 +466,7 @@
   </div>
 </div><script src="_static/jquery.js?v=5d32c60e"></script>
     <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-    <script src="_static/documentation_options.js?v=acc74ff5"></script>
+    <script src="_static/documentation_options.js?v=08bfcbec"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/scripts/qiskit-sphinx-theme.js?v=4d77b8ca"></script>
