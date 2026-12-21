@@ -149,8 +149,9 @@ Optionally you can truncate the M3 assignment matrix to only those elements of t
 are transitions between elements less than or equal to a given Hamming distance away from
 each other.  This does not change the dimensionality of the underlying matrix, but rather
 changes the sparsity pattern of the elements.  This is done using the ``distance`` keyword argument.
-By default, M3 computes the corrections out to the full distance.  In practice, if you include only
-up to ``distance=3`` elements, the result will be accurate answers in most cases.
+By default, M3 computes the corrections out to ``distance=3`` (or the number of measured bits, if
+that is smaller), which gives accurate answers in most cases.  Pass ``distance=-1`` to compute the
+corrections out to the full distance.
 
 .. jupyter-execute::
 
