@@ -217,9 +217,8 @@ setuptools.setup(
     url="",
     author="Paul Nation",
     author_email="paul.nation@ibm.com",
-    license="Apache 2.0",
+    license_expression="Apache-2.0",
     classifiers=[
-        "License :: OSI Approved :: Apache Software License",
         "Intended Audience :: Developers",
         "Intended Audience :: Science/Research",
         "Operating System :: Microsoft :: Windows",
