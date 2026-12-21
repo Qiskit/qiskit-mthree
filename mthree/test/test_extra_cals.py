@@ -14,7 +14,7 @@
 """Test is various methods agree"""
 
 import numpy as np
-import orjson
+import meteorjson
 from qiskit import QuantumCircuit
 from qiskit_ibm_runtime.fake_provider import FakeAthensV2 as FakeAthens
 
@@ -73,7 +73,7 @@ def test_save_cals(tmp_path):
     mit.cals_from_system(cals_file=cal_file)
     _ = mit.single_qubit_cals  # Force waiting since async=True by default
     with open(cal_file, "r", encoding="utf-8") as fd:
-        cals = np.array(orjson.loads(fd.read())["cals"], dtype=np.float32)
+        cals = np.array(meteorjson.loads(fd.read())["cals"], dtype=np.float32)
     assert np.array_equal(mit.single_qubit_cals, cals)
 
 
